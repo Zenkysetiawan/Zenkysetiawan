@@ -1,88 +1,123 @@
-# Hi there, I'm Zenky 👋
+# 👋 Hi there, I'm Zenky!
+
+\<p align="center">
+&#x20; \<img src="assets/github-banner.png" width="100%" alt="Zenky Developer Banner"/>
+\</p>
+
+\<h3 align="center">
+&#x20; Software Developer • AI Enthusiast • Tech Builder
+\</h3>
+
+\<p align="center">
+&#x20; \<i>Code. Learn. Build. Repeat. 🚀\</i>
+\</p>
+
+---
 
 ## 🚀 About Me
 
-Saya adalah seorang developer yang tertarik di dunia:
+I'm a passionate developer who loves building digital products, exploring new technologies, and turning ideas into real-world applications.
 
-* 🌐 Web Development
-* 📱 Mobile App Development
-* 🎨 UI/UX Design
-* ⚡ Frontend Development
-* 🔥 Backend Development
-* ☁️ Cloud & Database
+- 🌐 Interested in Web & Fullstack Development.
+- 📱 Exploring Mobile Application Development.
+- 🤖 Learning Artificial Intelligence and LLM Engineering.
+- 🎨 Passionate about UI/UX and modern interfaces.
+- ☁️ Exploring Cloud Computing, APIs, and Databases.
+- 💡 Always curious about how technology can solve real problems.
 
-Saat ini saya sedang fokus belajar dan mengembangkan project menggunakan:
-
-* React.js
-* Node.js
-* Flutter
-* Firebase
-* MySQL
-* Tailwind CSS
-* Supabase
+**Currently focused on:**
+JavaScript → React → Next.js → Python → AI Engineering.
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Frontend
+### Frontend Development
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge\&logo=tailwind-css\&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind)" />
+\</p>
 
-### Backend
+### Backend & Database
 
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge\&logo=supabase\&logoColor=3ECF8E)
-![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge\&logo=firebase\&logoColor=black)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,php,laravel,mysql,supabase,firebase](https://skillicons.dev/icons?i=nodejs,php,laravel,mysql,supabase,firebase)" />
+\</p>
 
-### Mobile
+### Mobile Development
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,dart,ionic](https://skillicons.dev/icons?i=flutter,dart,ionic)" />
+\</p>
 
----
+### Tools & Technologies
 
-## 📌 Current Projects
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,python,linux](https://skillicons.dev/icons?i=git,github,vscode,postman,python,linux)" />
+\</p>
 
-* 🚗 Marketplace Mobil Website
-* 🎫 Ticket Booking Website
-* 💰 Finance Tracker App
-* 🌱 EcoSphere Project
-* 📚 Library Management System
+### Artificial Intelligence (Learning)
 
----
-
-## 🎯 Goals
-
-* Menjadi Fullstack Developer
-* Membangun aplikasi yang bermanfaat
-* Konsisten upload project di GitHub
-* Membuat konten coding untuk membantu pemula
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge\&logo=openai\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/LLM_Engineering-00A67E?style=for-the-badge](https://img.shields.io/badge/LLM_Engineering-00A67E?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Prompt_Engineering-6366F1?style=for-the-badge](https://img.shields.io/badge/Prompt_Engineering-6366F1?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/AI_Agents-111827?style=for-the-badge](https://img.shields.io/badge/AI_Agents-111827?style=for-the-badge)" />
+\</p>
 
 ---
 
-## 📊 GitHub Stats
+## 💻 Featured Projects
 
-```txt
-⚡ Always learning new technologies
-🔥 Building projects consistently
-🚀 Improving step by step everyday
-```
-
----
-
-## 🌎 Connect With Me
-
-* GitHub: (https://github.com/Zenkysetiawan)
-* Instagram: _alzennn
-* Portfolio: [https://yourportfolio.com](https://yourportfolio.com)
+| Project                   | Description                                                     |
+| ------------------------- | --------------------------------------------------------------- |
+| 🌱 **EcoSphere**          | Digital environmental action platform for high school students. |
+| 📱 **TaskFlow**           | Mobile application for managing college assignments.            |
+| 🚗 **Car Marketplace**    | Website for buying and selling cars.                            |
+| 🎫 **Ticket Booking**     | Online ticket booking website.                                  |
+| 💰 **Finance Tracker**    | Application for tracking personal finances.                     |
+| 📚 **Library Management** | Digital library management system.                              |
 
 ---
 
-> "Code. Learn. Build. Repeat." 🚀
+## 🎯 My Goals
+
+- [ ] Become a professional Fullstack Developer.
+- [ ] Master React and Next.js.
+- [ ] Learn Python and AI fundamentals.
+- [ ] Build AI-powered applications.
+- [ ] Explore LLM Engineering, RAG, and AI Agents.
+- [ ] Build useful SaaS products.
+- [ ] Contribute to open-source projects.
+- [ ] Build a strong international developer portfolio.
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Zenkysetiawan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Zenkysetiawan\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Zenkysetiawan&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Zenkysetiawan\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=Zenkysetiawan&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Zenkysetiawan\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/Zenkysetiawan](https://github.com/Zenkysetiawan)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://instagram.com/\_alzennn](https://instagram.com/_alzennn)">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=00C853&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=00C853\&height=100\&section=footer)"/> \</p>
+
+\<p align="center">   \<b>⚡ Building the future, one line of code at a time.\</b> \</p>
+
+\<p align="center">
+&#x20; \<i>"Great things are built through consistency, curiosity, and code."\</i>
+\</p>
