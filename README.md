@@ -196,10 +196,6 @@ My personal portfolio with a 3D interactive lanyard, plus case studies like **Ec
 
 ## ✦ CONTRIBUTION ACTIVITY
 
-<img width="100%" alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Zenkysetiawan&bg_color=0B1020&color=67E8F9&line=818CF8&point=FFFFFF&area=true&hide_border=true&custom_title=Development%20Activity" />
-
-<br/><br/>
-
 <img width="100%" alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Zenkysetiawan/Zenkysetiawan/output/github-contribution-grid-snake-dark.svg" />
 
 </div>
